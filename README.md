@@ -1,6 +1,6 @@
 # symfony-geo-ds
 
-Version: 3.0.32
+Version: 3.0.33
 
 Design-system side of symfony-geo: an open source map with pins and a route
 
