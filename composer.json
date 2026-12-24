@@ -1,7 +1,7 @@
 {
   "name": "wexample/symfony-geo-ds",
   "description": "Design-system side of symfony-geo: an open source map with pins and a route",
-  "version": "3.0.55",
+  "version": "3.0.56",
   "type": "library",
   "license": "MIT",
   "autoload": {
@@ -24,9 +24,9 @@
     "php": ">=8.5",
     "wexample/symfony-design-system": ">=63.0.0",
     "wexample/symfony-geo": ">=10.0.0",
-    "wexample/symfony-helpers": ">=20.0.0",
+    "wexample/symfony-helpers": ">=20.1.0",
     "wexample/symfony-loader": ">=39.0.0",
-    "wexample/symfony-forms": ">=24.0.0",
+    "wexample/symfony-forms": ">=25.0.0",
     "symfony/intl": "^7.4 || ^8.0"
   },
   "require-dev": {
